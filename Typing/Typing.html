@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Animation</title>
+    <link rel="shutcut icon" type="x-icon" href="https://cdn-icons-png.flaticon.com/256/14984/14984982.png">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ed86d8;
+            font-family: Arial, sans-serif;
+        }
+        .typing-container {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            border-right: 5px solid rgb(40, 92, 176);
+            white-space: nowrap;
+            overflow: hidden;
+            width: 0;
+            animation: typing 4s steps(20, end) forwards, blink 0.5s infinite;
+        }
+
+        @keyframes typing {
+            from { width: 0; }  /* from { width: 0; }អត្ថបទចាប់ផ្ដើមបែបទំនេរ ពីព្រោះទំហំទទឹងគឺ 0។ */
+            to { width: 20em; } /* to { width: 20em; } ទំហំទទឹងក្លាយទៅជា 20em ដើម្បីបង្ហាញអត្ថបទដូចជាកំពុងវាយ។ */
+        }
+
+        @keyframes blink {
+            50% { border-color: transparent; }
+        } 
+        /* បង្ហាញ Animation របស់ cursor */
+    </style>
+</head>
+<body>
+    <div class="typing-container">Hello, welcome to animation writing!</div>
+</body>
+</html>
